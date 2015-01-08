@@ -14,7 +14,7 @@ Now you will need to switch to the ``develop`` branch. If it does not already ex
 
 `$ git checkout -b develop`
 
-If this type of workflow has already been established, the ``develop`` branch will already exist. If it does, run the following very similar command:
+If this type of workflow has already been established, the ``develop`` branch will already exist. If it does, run the following very similar command to switch to ``develop``:
 
 `$ git checkout develop`
 
