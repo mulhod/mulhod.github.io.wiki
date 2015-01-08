@@ -10,7 +10,7 @@ Basically, you will want to switch to (i.e., "check out") the ``develop`` branch
 
 This will display the branches that are present in your remote clone and the one you are currently in will be highlighted.
 
-Now, you will need to switch to the ``develop`` branch. If it does not already exist (which you can find out using the `git branch` command), create and switch to it by running the following command:
+Now you will need to switch to the ``develop`` branch. If it does not already exist (which you can find out using the `git branch` command), create and switch to it by running the following command:
 
 `$ git checkout -b develop`
 
