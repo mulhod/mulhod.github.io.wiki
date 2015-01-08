@@ -26,7 +26,7 @@ This will create the new branch based off of ``develop`` remotely and it will sw
 
 `$ git merge --no-ff feature/add-trips-tab`
 
-Note that this will prompt you to add a message. Pressing Ctrl+O will close the editor and merge in the changes, but you might want to paste in the message you used when you committed your changes to the ``feature/add-trips-tab`` branch and then press Ctrl+O to save the changes and Ctrl+X afterwards to close the editor and continue on with the merge. (Pressing Ctrl+X without making any changes will close the editor and cancel the merge.) Now, run `git push`.
+Note that this will prompt you to add a message. Pressing Ctrl+O will close the editor and merge in the changes, but you might want to paste in the message you used when you committed your changes to the ``feature/add-trips-tab`` branch and then press Ctrl+O to save the changes and Ctrl+X afterwards to close the editor and continue on with the merge. (Pressing Ctrl+X without making any changes will close the editor and cancel the merge.) Now run `git push`.
 
 Finally, switch to ``master`` by running `git checkout master` and then merge in the changes that were made in the ``develop`` branch using the same method. Run the following command:
 
