@@ -22,7 +22,7 @@ It might seem a little confusing at first, but the edit you will make will actua
 
 `$ git checkout -b feature/add-trips-tab`
 
-This will create the new branch based off of ``develop`` remotely and it will switch you to that branch. Now, make your changes and then commit and push them. Afterwards, switch back to the ``develop`` branch with `git checkout develop` and run the following command to merge in changes from the new feature branch:
+This will create the new branch based off of ``develop`` remotely and it will switch you to that branch. Now make your changes and then commit and push them. Afterwards, switch back to the ``develop`` branch with `git checkout develop` and run the following command to merge in changes from the new feature branch:
 
 `$ git merge --no-ff feature/add-trips-tab`
 
