@@ -41,3 +41,5 @@ It is recommended that you first switch to the ``develop`` branch and then make 
 `$ git merge --no-ff develop`
 
 Afterwards, push your changes and you're all set.
+
+If, however, you're very confused by this process and just want to make changes to ``master`` directly, just make your changes and then commit and push them.
